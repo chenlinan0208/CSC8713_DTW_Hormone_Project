@@ -51,5 +51,6 @@ of the five complete-data reference neighbors recovered after deletion.
 | `reference_neighbors.csv` | Top-five neighbors computed from complete trajectories |
 | `query_results.csv` | Retrieved neighbors and Recall@5 for individual queries |
 | `experiment_summary.csv` | Aggregated results by deletion pattern and rate |
+| `figure` | Visualization figures |
 
 All patient records and hormone measurements used in this project are synthetic.
