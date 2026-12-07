@@ -54,3 +54,7 @@ of the five complete-data reference neighbors recovered after deletion.
 | `figure` | Visualization figures |
 
 All patient records and hormone measurements used in this project are synthetic.
+
+## AI Usage
+
+ChatGPT was used to assist with research planning, synthetic data generation, code development, debugging, and documentation. Detailed information about AI assistance and team contributions is provided in the [AI Usage Record](AI_RECORD.md).
